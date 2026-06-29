@@ -11,6 +11,7 @@ A simple command-line calculator built with Python as my **second beginner proje
 * 📊 Modulus
 * 🔢 Power (`a ** b`)
 * 📉 Floor Division (`//`)
+* 📜 Stores calculation history
 * 🔄 Runs continuously until the user chooses to exit
 * ✅ Exit confirmation before closing the application
 * 🛡️ Basic input validation using `try` and `except`
@@ -18,12 +19,14 @@ A simple command-line calculator built with Python as my **second beginner proje
 
 ## 🛠️ Technologies Used
 
-* Python 3
+* Python 
+* List
 * Functions
 * `match-case`
-* Loops (`while`)
+* Loops (`while`,`for`)
 * Exception Handling (`try` / `except`)
 * User Input
+* Enumerate()
 
 ## 📂 Project Structure
 
@@ -83,6 +86,7 @@ While building this project, I practiced:
 * Using `match-case`
 * Working with loops
 * Handling invalid input with `try` and `except`
+* Storing and fetching data from a list
 * Improving code readability through comments and meaningful variable names
 * Creating a user-friendly command-line application
 

@@ -3,7 +3,8 @@
 # Project 2 :- Making Calculator app
 
 # Features:-
-# Performs 7 different mathematical operations
+# Performs different mathematical operations
+# Stores your calculation history
 # Confirms before exiting
 # Clear and detailed output
 # Easy to use
@@ -15,26 +16,32 @@ def take_inputs():
     b = float(input("Enter second number:-"))
     return a,b
 
+history = [] # An empty list to store the calculation history
+
 # Function to add two numbers
 def add(a,b):
     result = a+b
     print(f"The sum of {a} and {b} is {result}")
+    history.append(f"{a}+{b} = {result}")  # This stores the calculation you did in history[]
 
 # Function to subtract two numbers
 def subtract(a,b):
     diff = a-b
     print(f"The difference of {a} and {b} is {diff}")
+    history.append(f"{a}-{b} = {diff}")
 
 # Function to multiply two numbers
 def multiply(a,b):
     product = a*b
     print(f"The multiplication of {a} and {b} is {product}")  
+    history.append(f"{a}*{b} = {product}")
 
 # Function to divide a number by another
 def divide(a,b):
     if b!= 0:
         quotient = a/b
         print(f"On dividing {a} by {b} we get {quotient}")
+        history.append(f"{a}/{b} = {quotient}")
     else:
         print("The second number can't be 0")
 
@@ -43,6 +50,7 @@ def modulus(a,b):
     if b!= 0:
         remainder = a%b
         print(f"The modulus of {a} and {b} is {remainder}")
+        history.append(f"{a}%{b} = {remainder}")
     else:
         print("The second number can't be 0")          
 
@@ -50,14 +58,24 @@ def modulus(a,b):
 def power(a,b):
     power = a**b
     print(f"The value of {a} to the power {b} is {power}")
+    history.append(f"{a}**{b} = {power}")
 
 # Function for floor division
 def floor_div(a,b):
     if b!= 0:
         floor_division = a//b
         print(f"The floor division of {a} by {b} is {floor_division}")
+        history.append(f"{a}//{b} = {floor_division}")
     else:
         print("The second number can't be 0")   
+
+# Function that prints your calculation history
+def calc_history():
+    if history:
+        for number,item in enumerate(history,1):
+            print(f"{number}. {item}")
+    else:
+        print("No calculations yet")                
 
 
 # Main function that runs the calculator      
@@ -68,14 +86,15 @@ def main():
 
                 # Asking user what operation they want to perform      
                 print("="*28, " CALCULATOR ", "="*28)
-                print("1.Add(+)")
-                print("2.Subtract(-)") 
-                print("3.Multiply(x)")
-                print("4.Divide(/)")
-                print("5.Modulus(%)") 
-                print("6.Power(a**b)")
-                print("7.Floor division(//)")
-                print("8.Exit the calculator")
+                print("1.Add (+)")
+                print("2.Subtract (-)") 
+                print("3.Multiply (x)")
+                print("4.Divide (/)")
+                print("5.Modulus (%)") 
+                print("6.Power (a**b)")
+                print("7.Floor division (//)")
+                print("8.Calculation History")
+                print("9.Exit the calculator")
                 print("="*70)
                 choice = int(input("Enter your choice : "))
                 print("=" * 70)
@@ -110,7 +129,10 @@ def main():
                         a,b = take_inputs()
                         floor_div(a,b)
 
-                    case 8:
+                    case 8:                   
+                        calc_history()
+
+                    case 9:
                         try:
                             wish = input("Are you sure you want to exit?(y/n): ")
                             if wish == "y":
@@ -122,10 +144,10 @@ def main():
                             print(f"{Exception}")
 
                     case _:  # Handle invalid menu choices
-                        print("Invalid choice please select a valid number")
+                        print("Invalid choice, please select a valid number")
 
             except ValueError:
-                print("Please select numbers only 🔢") 
+                print("Invalid input. Please enter numbers only🔢.") 
                
 if __name__ == "__main__": 
     main()
