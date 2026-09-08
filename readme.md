@@ -11,27 +11,37 @@ A simple command-line calculator built with Python as my **second beginner proje
 * 📊 Modulus
 * 🔢 Power (`a ** b`)
 * 📉 Floor Division (`//`)
+* 📈 Percentage (`a% of b`)
+* √ Square Root
+* ❗ Factorial
+* |x| Absolute Value
+* 🔣 Logarithm
+* 📐 Trigonometric functions (`sin`, `cos`, `tan`, `cosec`, `sec`, `cot`)
 * 📜 Stores calculation history
+* 🗑️ Clear calculation history
 * 🔄 Runs continuously until the user chooses to exit
 * ✅ Exit confirmation before closing the application
 * 🛡️ Basic input validation using `try` and `except`
 * 💡 Supports both integers and decimal numbers
+* 📐 Supports trigonometric calculations in both degrees and radians
 
 ## 🛠️ Technologies Used
 
-* Python 
+* Python
+* Math module
 * List
 * Functions
 * `match-case`
-* Loops (`while`,`for`)
+* Loops (`while`, `for`)
 * Exception Handling (`try` / `except`)
 * User Input
-* Enumerate()
+* `enumerate()`
 
 ## 📂 Project Structure
 
 ```text
 Calculator-App/
+
 │
 ├── calculator.py
 └── README.md
@@ -61,19 +71,38 @@ python calculator.py
 
 ```text
 ============================  CALCULATOR  ============================
-1.Add(+)
-2.Subtract(-)
-3.Multiply(x)
-4.Divide(/)
-5.Modulus(%)
-6.Power(a**b)
-7.Floor division(//)
-8.Exit the calculator
+
+1. Basic Arithmetic
+2. Scientific Functions
+3. Trigonometry
+4. Calculation History
+5. Clear History
+6. Exit
+
 ======================================================================
+
+Enter your choice : 1
+
+====================  BASIC ARITHMETIC  ====================
+
+1. Add (+)
+2. Subtract (-)
+3. Multiply (×)
+4. Divide (/)
+5. Modulus (%)
+6. Power (a**b)
+7. Floor Division (//)
+8. Percentage (a% of b)
+
+============================================================
+
 Enter your choice : 4
+
 ======================================================================
+
 Enter first number:-1246
 Enter second number:-4
+
 On dividing 1246.0 by 4.0 we get 311.5
 ```
 
@@ -86,26 +115,30 @@ While building this project, I practiced:
 * Using `match-case`
 * Working with loops
 * Handling invalid input with `try` and `except`
+* Using Python's `math` module
+* Working with mathematical functions
+* Handling different mathematical operations
 * Storing and fetching data from a list
 * Improving code readability through comments and meaningful variable names
 * Creating a user-friendly command-line application
+* Organizing multiple operations using submenus
 
 ## 🔮 Future Improvements
 
-* Store calculation history
-* Scientific calculator functions
+* Save calculation history to a file
+* Memory functions (M+, M-, MR)
+* Previous answer (`ANS`) functionality
+* Better error handling and messages
 * GUI version using Tkinter
-* Better error messages
 * Theme/Color support
 * Unit converter
-* Memory functions (M+, M-, MR)
+* More advanced scientific calculator functions
 
-## 👨‍💻Author
+## 👨‍💻 Author
 
 ### Abhay Chauhan
 
 ---
-
 
 ## 📚 Learning Journey
 
